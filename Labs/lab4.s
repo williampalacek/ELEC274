@@ -232,5 +232,5 @@ LOCATION_STRING: .asciz "location "
 CONTAINS_STRING: .asciz " contains "
 END_STRING: .asciz " were code locations\n"
 STRING1: .asciz "ELEC274 by\n"
-STRING2: .asciz "Campbell, Zubia, Carl\n"
+STRING2: .asciz "Will Palacek\n"
     .end

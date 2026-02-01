@@ -160,7 +160,7 @@ pc_loop:
 N:      .word   5
 LIST1:  .word   5,0,15,0,4
 LIST2:  .skip   20
-NAME_STRING:    .asciz  "L3 by Campbell, Zubia, Carl\n"
+NAME_STRING:    .asciz  "L3 by Will Palacek\n"
 COPY_STRING:    .asciz  "copying list items:"
 PERIOD_STRING:  .asciz  ".."
 END_STRING:     .asciz  " of the items were 0\n"
